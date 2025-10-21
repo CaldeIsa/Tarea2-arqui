@@ -1,0 +1,31 @@
+---
+title: Infinix XL422
+brand: Infinix
+model: XL422
+processor: Core i3
+os: Windows 11 Home
+screenInches: 35.56
+ramGB: 8
+storageMB: 512
+touch: 'No'
+priceUSD: 335.88
+slug: infinix-xl422-core-i3
+_id: 45
+createdAt: '2025-10-21'
+---
+
+## Infinix XL422
+
+| Especificación | Valor |
+|---|---|
+| Marca | Infinix |
+| Modelo | XL422 |
+| Procesador | Core i3 |
+| Sistema Operativo | Windows 11 Home |
+| Tamaño de Pantalla (cm) | 35.56 |
+| RAM (GB) | 8 |
+| Almacenamiento (MB) | 512 |
+| Pantalla Táctil | No |
+| Precio (USD) | 335.88 |
+
+_Generado automáticamente desde `Laptops.csv`._
